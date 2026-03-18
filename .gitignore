@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Results (optionally commit these)
+results/*.json
+results/*.csv
+results/*.png
+!results/.gitkeep
+
+# ONNX model cache (large)
+onnx_models/
+
+# HuggingFace cache
+~/.cache/huggingface/
+
+# Streamlit
+.streamlit/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Docker
+docker/*.env
+
+# OS
+.DS_Store
+Thumbs.db
